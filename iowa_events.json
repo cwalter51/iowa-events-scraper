@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-23T23:27:42.529686",
-  "total_events": 10,
+  "scraped_at": "2026-12-01T01:13:29.774046",
+  "total_events": 9,
   "events": [
     {
       "title": "Battle By The River Rodeo",
@@ -30,24 +30,6 @@
       "subcategory": "football",
       "source": "Iowa Events Center",
       "source_url": "https://www.iowaeventscenter.com/events/",
-      "description": null,
-      "city": "Des Moines",
-      "teams": null,
-      "age_group": null,
-      "registration_url": null,
-      "latitude": 41.5868,
-      "longitude": -93.625
-    },
-    {
-      "title": "Des Moines Turkey Trot",
-      "date": "November 26, 2026",
-      "time": "8:00 AM",
-      "location": "Des Moines, IA",
-      "venue": "Downtown",
-      "category": "running",
-      "subcategory": "race",
-      "source": "RipRoar Events",
-      "source_url": "https://www.damtodsm.com/",
       "description": null,
       "city": "Des Moines",
       "teams": null,
