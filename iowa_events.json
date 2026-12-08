@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-01T01:13:29.774046",
-  "total_events": 9,
+  "scraped_at": "2026-12-08T01:24:19.582888",
+  "total_events": 8,
   "events": [
     {
       "title": "Battle By The River Rodeo",
@@ -80,24 +80,6 @@
       "time": "7:30 AM",
       "location": "West Des Moines, IA",
       "venue": "Various",
-      "category": "community",
-      "subcategory": "chamber",
-      "source": "WDM Chamber",
-      "source_url": "https://wdmchamber.org/",
-      "description": null,
-      "city": "West Des Moines",
-      "teams": null,
-      "age_group": null,
-      "registration_url": null,
-      "latitude": 41.5772,
-      "longitude": -93.7113
-    },
-    {
-      "title": "Best of the West Awards",
-      "date": "December 1, 2026",
-      "time": "5:00 PM - 7:00 PM",
-      "location": "West Des Moines, IA",
-      "venue": null,
       "category": "community",
       "subcategory": "chamber",
       "source": "WDM Chamber",
